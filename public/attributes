@@ -1,3 +1,10 @@
 attribute vendor_hal_fm;
 attribute vendor_hal_fm_client;
 attribute vendor_hal_fm_server;
+
+# Soter HAL client/server attributes. LineageOS 22.2's device/lineage/sepolicy/qcom makes
+# platform_app a vendor_hal_soter client; legacy-um declares these in qva/public, this tree
+# did not. kiwi ships no Soter HAL, so the attributes only need to exist.
+attribute vendor_hal_soter;
+attribute vendor_hal_soter_client;
+attribute vendor_hal_soter_server;
